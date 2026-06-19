@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Algorithm Explorer</title>
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      /* Improve text clarity and contrast */
+      html, body {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        text-rendering: optimizeLegibility;
+        color: #222 !important;
+      }
+      /* Ensure headings and lead text are crisp and high-contrast */
+      .display-6, .lead, .card-title, .navbar-brand {
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+        color: #0b2540 !important;
+      }
+    </style>
+  </head>
+  <body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Algorithm Explorer</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+           
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container py-5">
+      <header class="text-center mb-5">
+        <h1 class="display-6 fw-bold">Application d’algorithmes sur les tableaux et vecteurs</h1>
+        <p class="lead text-secondary">
+          Testez deux algorithmes : somme des éléments distincts et produit scalaire avec vérification de l’orthogonalité.
+        </p>
+      </header>
+
+      <div class="row g-4">
+        <section id="problem1" class="col-12 col-lg-6">
+          <div class="card shadow rounded h-100">
+            <div class="card-body">
+              <h2 class="card-title h5">Somme des éléments distincts</h2>
+              <p class="text-muted">Entrez deux tableaux numériques séparés par des virgules.</p>
+              <div class="mb-3">
+                <label for="array1" class="form-label">Tableau 1</label>
+                <input type="text" class="form-control" id="array1" placeholder="3, 1, 7, 9" />
+              </div>
+              <div class="mb-3">
+                <label for="array2" class="form-label">Tableau 2</label>
+                <input type="text" class="form-control" id="array2" placeholder="2, 4, 1, 9, 3" />
+              </div>
+              <button id="calculateSumBtn" class="btn btn-primary w-100">Calculer la somme</button>
+              <div id="sumResult" class="alert alert-success mt-4 d-none" role="alert"></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="problem2" class="col-12 col-lg-6">
+          <div class="card shadow rounded h-100">
+            <div class="card-body">
+              <h2 class="card-title h5">Produit scalaire des vecteurs</h2>
+              <p class="text-muted">Entrez deux vecteurs numériques de même taille.</p>
+              <div class="mb-3">
+                <label for="vector1" class="form-label">Vecteur 1</label>
+                <input type="text" class="form-control" id="vector1" placeholder="1, 2, 3" />
+              </div>
+              <div class="mb-3">
+                <label for="vector2" class="form-label">Vecteur 2</label>
+                <input type="text" class="form-control" id="vector2" placeholder="3, -1, 0" />
+              </div>
+              <button id="calculateDotProductBtn" class="btn btn-primary w-100">Calculer le produit scalaire</button>
+              <div class="mt-4">
+                <p id="dotProductResult" class="fw-semibold"></p>
+                <p id="orthogonalMessage" class="fw-semibold"></p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <section id="documentation" class="mt-5">
+        <div class="card shadow rounded">
+          <div class="card-body">
+            <h2 class="card-title h5">Documentation</h2>
+            <p class="text-muted mb-3">Utilisez ces exemples pour tester l’application :</p>
+            <ul>
+              <li><strong>Somme distincte :</strong> `3, 1, 7, 9` et `2, 4, 1, 9, 3` → Résultat : 13</li>
+              <li><strong>Produit scalaire :</strong> `1, 2, 3` et `3, -1, 0` → Produit scalaire : 0 (orthogonal)</li>
+            </ul>
+            <p>Les vecteurs doivent avoir la même longueur pour calculer correctement le produit scalaire.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-white py-3 border-top">
+      <div class="container text-center text-secondary">© 2026 Algorithm Explorer</div>
+    </footer>
+
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
